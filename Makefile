@@ -3,7 +3,7 @@ SHELL := /bin/sh
 GOLANGCI_LINT_VERSION := v2.14.0
 GOVULNCHECK_VERSION := v1.9.0
 # Scan with the toolchain that builds releases (GO_VERSION in the workflows).
-VULN_GO_VERSION := go1.27.3
+VULN_GO_VERSION := go1.27.5
 GORELEASER_VERSION := v2.18.0
 SYFT_VERSION := v1.51.1
 

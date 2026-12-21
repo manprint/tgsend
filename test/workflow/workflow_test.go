@@ -119,7 +119,7 @@ func TestWorkflowYAMLAndPolicy(t *testing.T) {
 			t.Errorf("action %q missing", action)
 		}
 	}
-	assertContains(t, ci, "GO_VERSION: '1.27.3'")
+	assertContains(t, ci, "GO_VERSION: '1.27.5'")
 	assertContains(t, ci, "GORELEASER_VERSION: v2.18.0")
 	assertContains(t, ci, "SYFT_VERSION: v1.51.1")
 	assertContains(t, ci, "permissions:\n  contents: read")

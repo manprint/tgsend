@@ -8,7 +8,7 @@ at Telegram's UTF-16 limit, and sends the resulting chunks in order.
 ## Requirements
 
 - A POSIX shell, `tar`, and either `sha256sum` or `shasum` for release installers
-- Go 1.27.3 and Make when building from source
+- Go 1.27.5 and Make when building from source
 - Docker with Buildx (only for the container and wrapper modes)
 - `curl` or `wget` when using an installer
 
